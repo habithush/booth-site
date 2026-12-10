@@ -1,0 +1,13 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["CS67C53RQP.com.shirishsharma.booth"],
+        "components": [
+          { "/": "/invite/*", "comment": "Group invites: /invite/<code>" },
+          { "/": "/u/*", "comment": "Friend links: /u/<username>" }
+        ]
+      }
+    ]
+  }
+}
